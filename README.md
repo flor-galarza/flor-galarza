@@ -1,3 +1,3 @@
 - 👋 Hi, I’m @flor-galarza
-- 👀 I’m interested in  Systems  - 🌱 I’m currenly learning  web development
-- 📫 How to reach me  email: flor.univ2024@gmail.com
+- 👀 I’m interested in  Systems
+- 📫 How to reach me  email: flor.cursos20@gmail.com
