@@ -1,3 +1,3 @@
 - 👋 Hi, I’m @flor-galarza
 - 👀 I’m interested in  Systems
-- 📫 How to reach me  email: flor.cursos20@gmail.com
+- 📫 How to reach me  email: florencia.galarzamaumary@gmail.com
